@@ -1,16 +1,13 @@
-Feed2JS Code
+Feed2JS
 ============
 by Alan Levine https://cogdogblog.com/
 
+Feed2JS was something I put together in crude PHP back in 2004 as a means of embedding RS feeds into web pages "just by copy/paste." (see [blogged history](https://cogdogblog.com/tag/feed2js/)).  It had a run successful/high uses in late 1990s and early 2000s once housed at http://feed2js.org but is not viable any more given its reliance on the very old Magpie RSS parser and it's code not up to modern PHP and security standards.
 
-This directory contains likely the last of Feed2JS source code. It's still running as a free public service at http://feed2js.org but it barely works and is not maintained. 
+As of April 22, 2023 [I am declaring it dead](https://cogdogblog.com/2023/04/calling-feed2js-time-of-death/).
 
-Most feeds will report error messages about it being invalid, this is the result of the ancient RSS parser not returning results. As of April 22, 2023 [I am declaring it dead](https://cogdogblog.com/2023/04/calling-feed2js-time-of-death/).
+This directory contains  the last of Feed2JS source code and is now archived. There are much better tools now and I bet folks can ask Claude to make a working version.
 
-
-I am sorry but making this code work is beyond my abilities.
-
-* **Update Oct 2025:** Maybe not dead, [a contributor has made under the hood changes to swap in a new parser](https://github.com/cogdog/feed2js/pull/35), and Feed2JS appears to maybe be workable. I have to do some more ecploring. But never say "dead"! 
 
 ABOUT
 -----
